@@ -21,5 +21,5 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/94rk?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=5D3FD3" alt="GitHub Followers">
+  <img src="https://img.shields.io/github/followers/wolflarp?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=5D3FD3" alt="GitHub Followers">
 </p>
