@@ -1,4 +1,4 @@
-<h1 align="center">hi im dark</h1>
+<h1 align="center">hi im darkk</h1>
   
 <p align="center">
   <a href="https://discord.com/users/1236576355148369940">
@@ -14,7 +14,7 @@
 
 <p align="center">
 - german<br>
-- love cats n wolves<br>
+- love cats and wolves<br>
 - i use c# btw<br>
 - active once every full moon<br>
 - furry<br>
