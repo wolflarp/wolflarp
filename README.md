@@ -15,7 +15,7 @@
 <p align="center">
 - german<br>
 - love cats and wolves<br>
-- i use c# btw<br>
+- i use c# and rust btw<br>
 - active once every full moon<br>
 - furry<br>
 </p>
